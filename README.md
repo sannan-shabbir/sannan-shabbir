@@ -2,13 +2,18 @@
 
 M.Sc. Autonomy Technologies student at FAU Erlangen-Nürnberg (Sensing & Perception, Planning & Control), with a B.Sc. in Mechatronics from NUST. I work on robotics software and like going down to the hardware: embedded C, FPGA design, and the maths behind estimation and reliability.
 
-**Projects**
+**Now working on**
 
-| Repository | What it is | State |
-|---|---|---|
-| [processor](https://github.com/sannan-shabbir/processor) | RISC-V processors in Verilog and SystemVerilog: a single-cycle core with a self-checking testbench run in CI, and a modular five-unit design | single-cycle core verified, modular design in progress |
-| [avr-embedded-labs](https://github.com/sannan-shabbir/avr-embedded-labs) | Register-level C for the ATmega16: ADC, interrupts, PWM, SPI between two microcontrollers | builds in CI |
-| [structural-reliability-matlab](https://github.com/sannan-shabbir/structural-reliability-matlab) | Probability of failure by Monte Carlo, Kriging-based AK-MCS and a multi-task GP experiment | research log, Monte Carlo results reproduced |
-| [fewlabel-indoor-seg](https://github.com/sannan-shabbir/fewlabel-indoor-seg) | Few-label indoor semantic segmentation on NYUv2: fine-tuned CNN vs. frozen DINOv2 | in progress |
+| Repository | What it is |
+|---|---|
+| [fewlabel-indoor-seg](https://github.com/sannan-shabbir/fewlabel-indoor-seg) | Few-label indoor semantic segmentation on NYUv2: fine-tuned CNN vs. frozen DINOv2 |
+
+**Completed**
+
+| Repository | Outcome |
+|---|---|
+| [processor](https://github.com/sannan-shabbir/processor) | Single-cycle RISC-V core in Verilog running loops and jumps (`add` to `jal`, 11 instructions), verified by two self-checking testbenches in CI |
+| [avr-embedded-labs](https://github.com/sannan-shabbir/avr-embedded-labs) | Six register-level C programs for the ATmega16: ADC, interrupts, PWM and an SPI link between two microcontrollers |
+| [structural-reliability-matlab](https://github.com/sannan-shabbir/structural-reliability-matlab) | Probability-of-failure study: Monte Carlo validated against the exact result, AK-MCS with Kriging, and why two failure modes called for a multi-task GP |
 
 **Tools:** C/C++, Python, MATLAB, Verilog/SystemVerilog, Vivado, Git, Linux
